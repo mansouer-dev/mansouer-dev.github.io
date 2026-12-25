@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mansouer-dev.github.io/sitemap.xml
